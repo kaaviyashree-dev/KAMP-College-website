@@ -1,0 +1,121 @@
+.header-shell {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 18px 24px;
+  background: var(--primary);
+  color: white;
+  border-radius: 0 0 28px 28px;
+  flex-wrap: wrap;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+}
+
+.header-logo {
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  background: white;
+  box-shadow: rgba(0, 0, 0, 0.14) 0 12px 28px;
+  object-fit: contain;
+  padding: 4px;
+}
+
+.header-brand {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.header-subtitle {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.92rem;
+}
+
+.header-center {
+  flex: 1;
+  text-align: center;
+}
+
+.header-center h1 {
+  margin: 0;
+  font-size: clamp(1.4rem, 2vw, 1.9rem);
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.header-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .header-shell {
+    justify-content: center;
+  }
+
+  .header-center {
+    order: 3;
+    width: 100%;
+  }
+}
+
+/* Role Switcher Styles */
+.role-switcher-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 6px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  transition: all 0.2s ease;
+}
+
+.role-switcher-container:hover {
+  background: rgba(255, 255, 255, 0.22);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.role-switcher-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #e2e8f0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: inline-block;
+}
+
+.role-switcher-select {
+  background: transparent;
+  color: white;
+  border: none;
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+  outline: none;
+  padding: 2px 4px;
+}
+
+.role-switcher-select option {
+  background: #2563EB;
+  color: white;
+  font-weight: 600;
+}
+

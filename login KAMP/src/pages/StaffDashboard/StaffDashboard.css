@@ -1,0 +1,365 @@
+.staff-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 24px;
+  padding: 24px;
+}
+
+.staff-main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.staff-dashboard-header {
+  margin-bottom: 4px;
+}
+
+.staff-dashboard-title {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #2d1f5f;
+  letter-spacing: -0.4px;
+}
+
+.staff-dashboard-sub {
+  margin: 6px 0 0 0;
+  font-size: 0.92rem;
+  color: #6b6b9a;
+  line-height: 1.4;
+}
+
+.staff-user-banner {
+  background: #f0ebff;
+  border-left: 4px solid #5B0AA8;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  color: #2d1f5f;
+}
+
+.staff-panels {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.dashboard-card {
+  background: white;
+  padding: 22px 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 16px rgba(91, 10, 168, 0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: 1px solid #ede9f8;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(91, 10, 168, 0.08);
+}
+
+.dashboard-card h3 {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #6b6b9a;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+}
+
+.dashboard-card p {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 800;
+  color: #2d1f5f;
+  line-height: 1.1;
+}
+
+.card-trend {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #8c8caa;
+}
+
+/* Accent top borders for cards */
+.stat-card-purple { border-top: 4px solid #5B0AA8; }
+.stat-card-green { border-top: 4px solid #16a34a; }
+.stat-card-cyan { border-top: 4px solid #0891b2; }
+.stat-card-orange { border-top: 4px solid #ea580c; }
+.stat-card-blue { border-top: 4px solid #1d4ed8; }
+.stat-card-magenta { border-top: 4px solid #be185d; }
+.stat-card-violet { border-top: 4px solid #7c3aed; }
+.stat-card-gold { border-top: 4px solid #d97706; }
+
+.dashboard-charts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.chart-card {
+  background: white;
+  padding: 24px;
+  border-radius: 20px;
+  box-shadow: 0 4px 16px rgba(91, 10, 168, 0.04);
+  border: 1px solid #ede9f8;
+}
+
+.chart-card h3 {
+  margin: 0;
+  font-size: 0.94rem;
+  color: #2d1f5f;
+  font-weight: 700;
+}
+
+.chart-bar {
+  height: 18px;
+  background: #f5f3ff;
+  border: 1px solid #ede9f8;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-top: 18px;
+}
+
+.chart-bar span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 14px;
+  height: 100%;
+  background: linear-gradient(135deg, #5B0AA8, #7c3aed);
+  color: white;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.chart-bar.purple span {
+  background: linear-gradient(135deg, #7c3aed, #a78bfa);
+}
+
+@media (max-width: 1080px) {
+  .staff-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .staff-panels {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dashboard-charts {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .staff-panels {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-charts {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Banner subrole badge */
+.banner-role-badge {
+  background: #5B0AA8;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-right: 8px;
+  letter-spacing: 0.5px;
+}
+
+/* SVG Chart styles */
+.svg-chart-container {
+  margin-top: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 160px;
+}
+
+.full-width-chart {
+  grid-column: span 2;
+}
+
+@media (max-width: 720px) {
+  .full-width-chart {
+    grid-column: span 1;
+  }
+}
+
+/* Pie Chart Layout */
+.pie-chart-flex {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  width: 100%;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.pie-svg {
+  filter: drop-shadow(0px 4px 12px rgba(0,0,0,0.05));
+}
+
+.pie-segment {
+  transition: stroke-width 0.2s ease;
+  cursor: pointer;
+}
+
+.pie-segment:hover {
+  stroke-width: 15;
+}
+
+.pie-text-val {
+  font-size: 1.1rem;
+  font-weight: 800;
+  fill: #2d1f5f;
+}
+
+.pie-text-lbl {
+  font-size: 0.52rem;
+  font-weight: 700;
+  fill: #6b6b9a;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.pie-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.legend-label {
+  font-size: 0.82rem;
+  color: #4b4b75;
+  font-weight: 600;
+}
+
+/* Horizontal Bar Chart Styles */
+.bar-chart-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.bar-chart-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.bar-dept-code {
+  width: 44px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #2d1f5f;
+}
+
+.bar-track {
+  flex: 1;
+  height: 10px;
+  background: #f1f5f9;
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 99px;
+  transition: width 0.8s ease-in-out;
+}
+
+.bar-percent {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #4b4b75;
+  width: 38px;
+  text-align: right;
+}
+
+/* Line / Area Chart Trend */
+.line-svg {
+  overflow: visible;
+}
+
+.line-val-text {
+  font-size: 0.64rem;
+  font-weight: 800;
+  fill: #2d1f5f;
+}
+
+.line-lbl-text {
+  font-size: 0.72rem;
+  font-weight: 700;
+  fill: #6b6b9a;
+}
+
+/* HOD CSE Special details card */
+.hod-dept-summary {
+  width: 100%;
+}
+
+.dept-spec-card {
+  background: #fbfbfe;
+  border: 1.5px solid #ede9f8;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.dept-spec-card h4 {
+  margin: 0 0 10px;
+  color: #2d1f5f;
+  font-size: 0.94rem;
+}
+
+.spec-stat {
+  margin: 4px 0;
+  font-size: 0.84rem;
+  color: #4b4b75;
+}
+
+.dept-progress-bar-container {
+  margin-top: 10px;
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.dept-progress-bar {
+  height: 100%;
+  border-radius: 99px;
+}
+
+.chart-empty-state {
+  color: #8c8caa;
+  font-style: italic;
+  font-size: 0.88rem;
+}
+

@@ -1,0 +1,49 @@
+.portal-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 24px;
+  padding: 24px;
+}
+
+.portal-main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.card {
+  background: white;
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+  padding: 24px;
+}
+
+.portal-actions h3 {
+  margin-top: 0;
+  color: var(--primary);
+}
+
+.portal-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.portal-link {
+  padding: 18px;
+  border-radius: 20px;
+  background: var(--surface-2);
+  color: var(--text);
+  transition: transform 0.2s ease;
+}
+
+.portal-link:hover {
+  transform: translateY(-4px);
+}
+
+@media (max-width: 900px) {
+  .portal-grid {
+    grid-template-columns: 1fr;
+  }
+}
